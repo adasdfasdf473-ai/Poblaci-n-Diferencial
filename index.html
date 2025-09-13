@@ -650,6 +650,51 @@ body::after {
         </div>
     </div>
 
+<!-- Modal Metodología MGA -->
+<div class="modal" id="modal-mga">
+  <div class="modal-content">
+    <span class="close" id="close-mga">&times;</span>
+    <h2 class="modal-title">Metodología MGA</h2>
+    <p class="modal-text">
+      La <strong>Metodología General Ajustada (MGA)</strong> es una herramienta diseñada por el
+      Departamento Nacional de Planeación (DNP) para la formulación, evaluación y
+      seguimiento de proyectos de inversión pública.  
+    </p>
+    <p class="modal-text">
+      Consta de las siguientes fases:
+      <ul>
+        <li><b>Identificación:</b> definición del problema y de los objetivos.</li>
+        <li><b>Preparación:</b> estructuración técnica, social y económica del proyecto.</li>
+        <li><b>Evaluación:</b> análisis de viabilidad y sostenibilidad.</li>
+        <li><b>Programación:</b> planeación de actividades, tiempos y recursos.</li>
+        <li><b>Ejecución:</b> puesta en marcha, seguimiento y control.</li>
+      </ul>
+    </p>
+  </div>
+</div>
+
+<script>
+const btnMGA = document.getElementById("btn-mga");
+const modalMGA = document.getElementById("modal-mga");
+const closeMGA = document.getElementById("close-mga");
+
+btnMGA.addEventListener("click", () => {
+  modalMGA.style.display = "flex";
+});
+
+closeMGA.addEventListener("click", () => {
+  modalMGA.style.display = "none";
+});
+
+window.addEventListener("click", (e) => {
+  if (e.target === modalMGA) {
+    modalMGA.style.display = "none";
+  }
+});
+</script>
+
+    
+
     <script>
         // Información detallada para cada nodo
         const nodeInfo = {
@@ -1014,4 +1059,5 @@ body::after {
         }
     </script>
 </body>
+
 </html>
